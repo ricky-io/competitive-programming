@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "ABC_486_C",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "11 2\no.o...o.o.o\n",
+      "output": "2"
+    },
+    {
+      "input": "8 3\nooo.oooo\n",
+      "output": "4"
+    },
+    {
+      "input": "40 5\n.oooo.o..o...oo.oo..o.oo.oo..o..o..o.oo.\n",
+      "output": "14"
+    }
+  ]
+}

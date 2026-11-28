@@ -1,0 +1,1 @@
+g++ -std=gnu++17 -O2 -Wall -o '/home/rishi-kumar/Competitive Programming/AtCoder Problems/AtCoder Beginner Contest 486/.cp-pilot/bin/ABC_486_A_cpp' '/home/rishi-kumar/Competitive Programming/AtCoder Problems/AtCoder Beginner Contest 486/ABC_486_A.cpp'

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "ABC_486_A",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "3\nABC\n",
+      "output": "Alpha Bravo Charlie\n"
+    },
+    {
+      "input": "6\nCCABAC\n",
+      "output": "Charlie Charlie Alpha Bravo Alpha Charlie\n"
+    }
+  ]
+}
