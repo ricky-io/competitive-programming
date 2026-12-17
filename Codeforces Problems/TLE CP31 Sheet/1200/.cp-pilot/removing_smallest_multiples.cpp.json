@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "removing_smallest_multiples",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "6\n6\n111111\n7\n1101001\n4\n0000\n4\n0010\n8\n10010101\n15\n110011100101100\n",
+      "output": "0\n11\n4\n4\n17\n60\n"
+    }
+  ]
+}
