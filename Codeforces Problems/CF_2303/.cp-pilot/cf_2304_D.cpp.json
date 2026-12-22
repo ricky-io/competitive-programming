@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "cf_2304_D",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "7\n3 0\nowl\n5 0\noxowl\n10 3\ncodeforces\n6 1\nwolooo\n4 3\nlllo\n6 0\nowooll\n6 2\nwolwow\n",
+      "output": "3\n4\n5\n0\n3\n3\n4\n"
+    }
+  ]
+}

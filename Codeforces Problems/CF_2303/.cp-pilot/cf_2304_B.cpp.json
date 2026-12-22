@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "cf_2304_B",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "9\nLS\nSL\nSLS\nLLS\nSSL\nSSS\nLSS\nSLSS\nSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS\n",
+      "output": "4\n-1\n9\n5\n-1\n15\n8\n17\n2251799813685247\n"
+    }
+  ]
+}

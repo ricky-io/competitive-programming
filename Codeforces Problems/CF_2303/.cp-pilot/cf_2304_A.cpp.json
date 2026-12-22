@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "cf_2304_A",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "6\n3\n10 1 1\n3\n9 10 9\n4\n1 5 1 5\n5\n1 1 2 1 1\n2\n1 1\n6\n1 1 5 5 1 1\n",
+      "output": "9\n8\n4\n0\n0\n3\n"
+    }
+  ]
+}
