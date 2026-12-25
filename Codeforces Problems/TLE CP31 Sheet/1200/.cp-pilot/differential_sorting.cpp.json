@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "differential_sorting",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "3\n5\n5 -4 2 -1 2\n3\n4 3 2\n3\n-3 -2 -1\n",
+      "output": "2\n1 2 3\n3 4 5\n-1\n0\n"
+    }
+  ]
+}
