@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "Atc_490_C",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "3\n..#\n.#.\n",
+      "output": "3"
+    },
+    {
+      "input": "4\n....\n....\n",
+      "output": "4"
+    },
+    {
+      "input": "8\n#...#.#.\n#.#.#...\n",
+      "output": "6"
+    }
+  ]
+}
