@@ -1,0 +1,1 @@
+g++ -std=gnu++17 -O2 -Wall -o '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_1144/.cp-pilot/bin/ccf_1144_A_cpp' '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_1144/ccf_1144_A.cpp'

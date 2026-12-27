@@ -1,0 +1,1 @@
+g++ -std=gnu++17 -O2 -Wall -o '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_1144/.cp-pilot/bin/cf_1144_C_optimized_cpp' '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_1144/cf_1144_C_optimized.cpp'
