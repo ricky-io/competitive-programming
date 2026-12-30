@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "rock_annd_lever",
+  "group": "",
+  "url": "",
+  "interactive": false,
+  "timeLimit": 0,
+  "memoryLimit": 0,
+  "tests": [
+    {
+      "input": "5\n5\n1 4 3 7 10\n3\n1 1 1\n4\n6 2 5 3\n2\n2 4\n1\n1\n",
+      "output": "1\n3\n2\n0\n0\n"
+    }
+  ]
+}

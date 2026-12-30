@@ -1,0 +1,1 @@
+g++ -std=gnu++17 -O2 -Wall -o '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_Good_Bye_2026/.cp-pilot/bin/CF_good_bye_D_optimized_cpp' '/home/rishi-kumar/Competitive Programming/Codeforces Problems/CF_Good_Bye_2026/CF_good_bye_D_optimized.cpp'
